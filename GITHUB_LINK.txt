@@ -1,0 +1,2 @@
+GitHub repository: <https://github.com/<org-or-user>/insurance-policy-assistant>
+Phase tag: assignment-1
