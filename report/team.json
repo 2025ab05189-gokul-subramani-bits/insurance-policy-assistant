@@ -20,8 +20,8 @@
       "ai_use": "<how YOU used AI tools for your module and what you changed/tested yourself>"
     },
     {
-      "name": "<Member 2 name>",
-      "bits_id": "<BITS-ID-ending-5148>",
+      "name": "Saravanakumar R",
+      "bits_id": "2025AB05148",
       "coordinator": false,
       "module": "Semantic retrieval, hybrid re-rank, policy inference (L6)",
       "files": "src/insurebot/retriever.py (search, clean_query, infer_policy), scripts/calibrate_retrieval.py",
@@ -34,7 +34,7 @@
       "ai_use": "<how YOU used AI tools for your module and what you changed/tested yourself>"
     },
     {
-      "name": "Gokul Subramani",
+      "name": "Gokul S",
       "bits_id": "2025AB05189",
       "coordinator": true,
       "module": "Grounded generation and citations (L7-L8)",
